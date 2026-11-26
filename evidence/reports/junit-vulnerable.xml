@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="4.019" tests="4" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-11-26T05:12:09" tests="0" file="cypress\e2e\login_lab.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Laboratório de login — análise de vulnerabilidades" timestamp="2026-11-26T05:12:09" tests="4" time="4.015" failures="0">
+    <testcase name="Laboratório de login — análise de vulnerabilidades CT-01 credenciais validas" time="1.813" classname="CT-01 credenciais validas">
+    </testcase>
+    <testcase name="Laboratório de login — análise de vulnerabilidades CT-02 senha invalida" time="0.884" classname="CT-02 senha invalida">
+    </testcase>
+    <testcase name="Laboratório de login — análise de vulnerabilidades CT-03 injecao sql" time="0.903" classname="CT-03 injecao sql">
+    </testcase>
+    <testcase name="Laboratório de login — análise de vulnerabilidades CT-04 health do laboratorio" time="0.332" classname="CT-04 health do laboratorio">
+    </testcase>
+  </testsuite>
+</testsuites>

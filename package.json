@@ -1,0 +1,15 @@
+{
+  "name": "dio-agent-lab-evidencias",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automação de testes e coleta de evidências do desafio DIO Agent",
+  "scripts": {
+    "test:lab": "node scripts/run-lab-tests.js",
+    "test:lab:vulnerable": "node scripts/run-lab-tests.js vulnerable",
+    "test:lab:fixed": "node scripts/run-lab-tests.js fixed",
+    "xlsx": "python scripts/build_xlsx.py"
+  },
+  "devDependencies": {
+    "cypress": "^16.4.0"
+  }
+}

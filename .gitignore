@@ -10,3 +10,10 @@ Thumbs.db
 # Logs e temporários
 *.log
 .tmp/
+
+# Automação de testes e laboratório
+node_modules/
+__pycache__/
+*.pyc
+lab/lab.db
+evidence/videos/*.mp4
