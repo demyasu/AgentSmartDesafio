@@ -6,7 +6,7 @@ Olá, comunidade! 👋
 
 Acabei de concluir o desafio de **Agente Inteligente para Cibersegurança** e quero compartilhar o caminho, porque a maior lição não foi sobre SQL Injection: foi descobrir que dá para especializar um agente **sem treinar modelo nenhum**, apenas escrevendo arquivos.
 
-**Repositório:** [link do meu repositório público no GitHub]
+**Repositório:** https://github.com/demyasu/AgentSmartDesafio
 
 ---
 
